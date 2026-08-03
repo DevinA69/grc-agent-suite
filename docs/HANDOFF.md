@@ -35,7 +35,8 @@ python --version   # must report 3.12.10
 ### Scaffold created
 
 ```
-CLAUDE.md  README.md  .gitignore  .python-version  requirements.txt (empty)
+CLAUDE.md  README.md  .gitignore  .gitattributes  .python-version
+requirements.txt (empty)
 src/ evals/ dashboard/          (.gitkeep placeholders)
 docs/MASTER.md  docs/HANDOFF.md  docs/RUNBOOK-recovery.md
 docs/decisions/001-replay-demo-not-live-agent.md
