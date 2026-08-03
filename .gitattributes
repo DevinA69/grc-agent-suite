@@ -1,0 +1,38 @@
+# Normalize line endings so this repo is clean for anyone who clones it,
+# on any OS. Without this, Windows CRLF leaks into commits and every file
+# looks fully rewritten in diffs on macOS/Linux.
+
+# Default: Git stores text as LF, checks out native line endings.
+* text=auto eol=lf
+
+# Windows-native script formats that require CRLF.
+*.ps1   text eol=crlf
+*.psm1  text eol=crlf
+*.psd1  text eol=crlf
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# Shell scripts must stay LF even on Windows or they won't execute.
+*.sh    text eol=lf
+
+# Explicit text types (helps Git diff them properly).
+*.py    text eol=lf
+*.md    text eol=lf
+*.json  text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.toml  text eol=lf
+*.tf    text eol=lf
+*.ts    text eol=lf
+*.astro text eol=lf
+
+# Binaries: never touch these.
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.webp  binary
+*.ico   binary
+*.pdf   binary
+*.woff  binary
+*.woff2 binary
