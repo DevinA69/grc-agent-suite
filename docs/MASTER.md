@@ -75,6 +75,8 @@ one; never edit a record in place.
 | [001](decisions/001-replay-demo-not-live-agent.md) | Public dashboard replays captured runs; no live agent execution | Accepted |
 | [002](decisions/002-read-only-graph-scopes.md) | All Microsoft Graph permissions are read-only | Accepted |
 | [003](decisions/003-python-312-pinned.md) | Python 3.12 pinned for the whole project | Accepted |
+| 004 | *Reserved* — PowerShell execution policy | Pending |
+| [005](decisions/005-apache-2-license.md) | Apache License 2.0 | Accepted |
 
 ## Current state
 
