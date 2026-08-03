@@ -1,25 +1,56 @@
-# Secrets and credentials — never commit
+# ---- Secrets and credentials: never commit ----
 .env
 .env.*
 !.env.example
 *.pem
 *.key
 *.pfx
+*.p12
 credentials.json
 token*.json
 secrets/
+.msal_cache*
 
-# Python
+# ---- Terraform (state files store secrets in plaintext) ----
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.terraform/
+crash.log
+# note: .terraform.lock.hcl is deliberately NOT ignored — it pins provider
+# versions and belongs in version control.
+
+# ---- Python ----
 .venv/
+venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 *.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
 
-# Editors / OS
+# ---- Node / Astro (dashboard) ----
+node_modules/
+dashboard/dist/
+dashboard/.astro/
+.cache/
+
+# ---- Tooling output ----
+garak_runs/
+*.report.jsonl
+.promptfoo/
+promptfoo-errors.log
+langfuse.log
+
+# ---- Editors / OS ----
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+desktop.ini

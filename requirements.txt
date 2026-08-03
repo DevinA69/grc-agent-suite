@@ -1,0 +1,5 @@
+# GRC Agent Suite — Python dependencies
+# Python 3.12 only (see docs/decisions/003-python-312-pinned.md)
+#
+# Intentionally empty. Dependencies are added in Act 1, pinned, one at a time,
+# with a stated reason.
